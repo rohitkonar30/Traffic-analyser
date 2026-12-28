@@ -1,0 +1,13 @@
+Metric,Value
+train/box_loss,0.50149
+train/cls_loss,0.3938
+train/l1_loss,0.00612
+precision,0.798897
+recall,0.646086
+mAP50,0.908224
+mAP50-95,0.680298
+val/box_loss,1.90668
+val/cls_loss,1.26602
+val/l1_loss,0.01527
+lr,0.000002
+epoch,100
