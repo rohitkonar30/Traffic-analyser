@@ -1,0 +1,7 @@
+Metric,Value
+train/loss,0.00017
+accuracy_top1,1
+accuracy_top5,1
+val/loss,1.82129
+lr,0.000033
+epoch,100
